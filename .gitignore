@@ -1,0 +1,32 @@
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
+*.bak
+*.old
+
+# Dependencias e variaveis de ambiente
+node_modules/
+.env
+.env.*
+
+# Materiais de aula e documentos binarios que nao pertencem ao site
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.pdf
+*.zip
+*.rar

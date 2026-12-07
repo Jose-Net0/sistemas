@@ -1,29 +1,47 @@
 # Fundamentos de Desenvolvimento Web — HTML5, CSS3 e JavaScript
 
-Repositório reunindo projetos práticos, recriações de interfaces e exercícios de construção de páginas web desenvolvidos durante a graduação em **Licenciatura em Computação (IFTM)**.
+Repositório reunindo projetos práticos, recriações de interfaces e páginas institucionais desenvolvidas durante a graduação em **Licenciatura em Computação (IFTM)**.
 
 > **Vitrine Interativa Online (GitHub Pages):** [https://jose-net0.github.io/sistemas/](https://jose-net0.github.io/sistemas/)
 
 ---
 
-## Principais Projetos no Repositório
+## Projetos no Repositório
 
-| Projeto | Tecnologias | Acesso Direto Online |
-| :--- | :---: | :--- |
-| **História dos Video-Games** *(Projeto Final)* | HTML5 & CSS3 | [Visualizar página](https://jose-net0.github.io/sistemas/projeto%20final/index.html) |
-| **Landing Page — Estilo Uber** | HTML5 & CSS3 | [Visualizar página](https://jose-net0.github.io/sistemas/site%20uber/index.html) |
-| **Fluxo de Cadastro e Login — Estilo iFood** | HTML5, CSS3 & JS | [Visualizar página](https://jose-net0.github.io/sistemas/site%20simulando%20login%20ifood/src/index.html) |
-| **Layout Institucional — IFTM** | HTML5 & CSS3 | [Visualizar página](https://jose-net0.github.io/sistemas/atividade%20pagina%20do%20iftm/lista09.html) |
-| **Portal Web Design na Prática** | HTML5 & CSS3 | [Visualizar página](https://jose-net0.github.io/sistemas/aprendendo%20desing%20e%20css/index.html) |
-| **Apostila Tecnologias Web** | HTML5 & CSS3 | [Visualizar página](https://jose-net0.github.io/sistemas/pagina%20de%20atividade%20com%20css/layout.html) |
+| Projeto | Tecnologias | Código no Repositório | Acesso Direto Online |
+| :--- | :---: | :--- | :--- |
+| **História dos Video-Games** *(Projeto Final)* | HTML5 & CSS3 | [`projetos/historia-dos-videogames/`](./projetos/historia-dos-videogames/) | [Visualizar página](https://jose-net0.github.io/sistemas/projetos/historia-dos-videogames/index3.html) |
+| **Landing Page — Estilo Uber** | HTML5 & CSS3 | [`projetos/landing-page-uber/`](./projetos/landing-page-uber/) | [Visualizar página](https://jose-net0.github.io/sistemas/projetos/landing-page-uber/index.html) |
+| **Fluxo de Login e Cadastro — Estilo iFood** | HTML5, CSS3, Bootstrap & JS | [`projetos/login-ifood/`](./projetos/login-ifood/) | [Visualizar página](https://jose-net0.github.io/sistemas/projetos/login-ifood/src/index3.html) |
+| **Portal Web Design na Prática** | HTML5 & CSS3 | [`projetos/portal-web-design/`](./projetos/portal-web-design/) | [Visualizar página](https://jose-net0.github.io/sistemas/projetos/portal-web-design/index.html) |
+| **Página Institucional — IFTM** | HTML5 & CSS3 | [`projetos/institucional-iftm/`](./projetos/institucional-iftm/) | [Visualizar página](https://jose-net0.github.io/sistemas/projetos/institucional-iftm/lista09.html) |
+| **Portal do Curso Sistemas para Internet — IFTM** | HTML5 & CSS3 | [`projetos/curso-sistemas-iftm/`](./projetos/curso-sistemas-iftm/) | [Visualizar página](https://jose-net0.github.io/sistemas/projetos/curso-sistemas-iftm/Lista.html) |
+| **Apostila Tecnologias Web** | HTML5 & CSS3 | [`projetos/apostila-tecnologias-web/`](./projetos/apostila-tecnologias-web/) | [Visualizar página](https://jose-net0.github.io/sistemas/projetos/apostila-tecnologias-web/layout.html) |
 
-Além dos projetos principais acima, o repositório preserva pastas de evolução gradual de estudos com tabelas, formulários, seletores e posicionamento CSS (`introducao/`, `aprendendo tabela e mais/`, `aprendendo css e mais/`, `exercicio pagina/`).
+---
+
+## Estrutura Organizada
+
+```text
+sistemas/
+├── .gitignore
+├── index.html                           # Vitrine principal (GitHub Pages)
+├── README.md
+└── projetos/
+    ├── apostila-tecnologias-web/        # Layout editorial e listas estilizadas
+    ├── curso-sistemas-iftm/             # Portal acadêmico do curso no IFTM
+    ├── historia-dos-videogames/         # Projeto final multi-páginas
+    ├── institucional-iftm/              # Página institucional dos campi do IFTM
+    ├── landing-page-uber/               # Recriação de landing page
+    ├── login-ifood/                     # Telas de login/cadastro com validação JS
+    └── portal-web-design/               # Portal com animações e galeria CSS
+```
 
 ---
 
 ## Como Executar Localmente
 
-Basta clonar o repositório e abrir o arquivo `index.html` da raiz em qualquer navegador moderno:
+Clone o repositório e abra o arquivo `index.html` da raiz em qualquer navegador moderno:
 
 ```bash
 git clone https://github.com/Jose-Net0/sistemas.git
