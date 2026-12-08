@@ -25,8 +25,15 @@ Repositório reunindo projetos práticos, recriações de interfaces e páginas 
 ```text
 sistemas/
 ├── .gitignore
-├── index.html                           # Vitrine principal (GitHub Pages)
+├── index.html                           # Entrada da vitrine (GitHub Pages)
 ├── README.md
+├── vitrine/
+│   ├── assets/
+│   │   └── favicon.svg                  # Ícone da vitrine
+│   ├── css/
+│   │   └── style.css                    # Estilos da vitrine
+│   └── js/
+│       └── main.js                      # Fundo cinético, filtros, tema e modal
 └── projetos/
     ├── apostila-tecnologias-web/        # Layout editorial e listas estilizadas
     ├── curso-sistemas-iftm/             # Portal acadêmico do curso no IFTM
