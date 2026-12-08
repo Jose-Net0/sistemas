@@ -6,6 +6,18 @@ Repositório reunindo projetos práticos, recriações de interfaces e páginas 
 
 ---
 
+## Prévia da Vitrine
+
+| Tema Escuro | Tema Claro |
+| :---: | :---: |
+| ![Vitrine em tema escuro](./vitrine/assets/01-inicio-tema-escuro.jpg) | ![Vitrine em tema claro](./vitrine/assets/02-inicio-tema-claro.jpg) |
+
+**Projetos Publicados:**
+
+![Lista interativa de projetos publicados na vitrine](./vitrine/assets/03-projetos-publicados.jpg)
+
+---
+
 ## Projetos no Repositório
 
 | Projeto | Tecnologias | Código no Repositório | Acesso Direto Online |
@@ -29,6 +41,9 @@ sistemas/
 ├── README.md
 ├── vitrine/
 │   ├── assets/
+│   │   ├── 01-inicio-tema-escuro.jpg    # Prévia da vitrine (tema escuro)
+│   │   ├── 02-inicio-tema-claro.jpg     # Prévia da vitrine (tema claro)
+│   │   ├── 03-projetos-publicados.jpg   # Prévia da listagem de projetos
 │   │   └── favicon.svg                  # Ícone da vitrine
 │   ├── css/
 │   │   └── style.css                    # Estilos da vitrine
