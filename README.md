@@ -1,4 +1,4 @@
-# Fundamentos de Desenvolvimento Web — HTML5, CSS3 e JavaScript
+# Vitrine de Desenvolvimento Web
 
 Repositório reunindo projetos práticos, recriações de interfaces e páginas institucionais desenvolvidas durante a graduação em **Licenciatura em Computação (IFTM)**.
 
